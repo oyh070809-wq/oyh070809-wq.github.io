@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#17141c" />
+  <meta name="description" content="我是张德帅，喜欢旅行，也喜欢用照片记录生活。这里收着我的旅行照片、山野与海边的片刻。" />
+  <title>张德帅｜在路上，记录生活</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+  <script src="portrait.js" type="module"></script>
+</head>
+<body class="personal-site">
+  <a data-zh="跳到旅行相册" data-en="Skip to travel photographs" class="skip" href="#work">跳到旅行相册</a>
+  <header class="nav">
+    <a class="logo personal-logo" href="#top" aria-label="张德帅的个人网站">张德帅<span>ON THE ROAD</span></a>
+    <nav aria-label="主导航">
+      <a data-zh="关于我" data-en="About me" href="#about">关于我</a>
+      <a data-zh="旅行相册" data-en="Travel journal" href="#work">旅行相册</a>
+      <a data-zh="慢一点" data-en="A quiet moment" href="#slow">慢一点</a>
+    </nav>
+    <button class="language" aria-label="切换为英文">中文 <span>/</span> EN</button>
+  </header>
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-topline"><span data-zh="张德帅的个人网站" data-en="ZHANG DESHUAI · PERSONAL JOURNAL" >张德帅的个人网站</span><span data-zh="旅行 / 影像 / 生活" data-en="TRAVEL / PHOTOGRAPHS / LIFE" >旅行 / 影像 / 生活</span></div>
+      <div class="hero-copy">
+        <h1 class="personal-heading"><span data-zh="你好，" data-en="Hi," >你好，</span><span data-zh="我是" data-en="I’m" >我是</span><em data-zh="张德帅。" data-en="Zhang Deshuai." >张德帅。</em></h1>
+        <p data-zh="喜欢出去走走，也喜欢把路上的片刻留下来。这里放着我的旅行照片，还有一些关于我的记录。" data-en="I like getting out into the world and keeping a few moments along the way. These are my travel photographs, and a little about me." >喜欢出去走走，也喜欢把路上的片刻留下来。这里放着我的旅行照片，还有一些关于我的记录。</p>
+        <a data-zh="翻开我的相册" data-en="Open my travel journal" class="journal-link" href="#work">翻开我的相册</a>
+      </div>
+      <div class="sculpture portrait" role="group" aria-label="张德帅的交互粒子人像" aria-describedby="portrait-hint">
+        <img class="portrait-fallback" src="assets/portrait-preview.png" alt="由青白色粒子组成的张德帅半身像，戴着帽子和墨镜。" width="960" height="1280" />
+        <canvas id="particles" aria-hidden="true"></canvas>
+        <div class="orbit-label"><span class="small-cross" aria-hidden="true">+</span><span data-zh="另一种方式，认识我" data-en="ANOTHER WAY TO MEET ME" >另一种方式，认识我</span></div>
+        <div class="sculpture-controls">
+          <span data-zh="移入散开 · 移开聚回" data-en="Move across. Watch it return." class="gesture" id="portrait-hint">移入散开 · 移开聚回</span>
+          <button data-zh="散开一下" data-en="Scatter" class="portrait-scatter" type="button">散开一下</button>
+        </div>
+      </div>
+      <div class="hero-bottom"><span data-zh="往下翻，认识更多的我" data-en="SCROLL FOR A LITTLE MORE OF ME" >往下翻，认识更多的我</span><span class="vertical-line" aria-hidden="true"></span><span data-zh="把生活，放进旅途" data-en="LIFE, ALONG THE WAY" >把生活，放进旅途</span></div>
+    </section>
+    <section id="about" class="about personal-about section-pad">
+      <figure class="about-portrait reveal"><img src="assets/travel/mountain-moment.jpg" width="1080" height="1440" alt="戴着帽子和墨镜的张德帅站在山石上，双手竖起大拇指，身后是云层和金色的天光。" data-alt-zh="戴着帽子和墨镜的张德帅站在山石上，双手竖起大拇指，身后是云层和金色的天光。" data-alt-en="Zhang Deshuai stands on rocks with both thumbs up, against mountains, clouds and golden light." class="" style="object-position:50% 55%" loading="lazy" decoding="async" draggable="false" /><figcaption><span data-zh="山间留影 · 给这一刻点个赞" data-en="In the mountains · A thumbs-up to this moment" >山间留影 · 给这一刻点个赞</span></figcaption></figure>
+      <div class="about-main">
+        <span data-zh="关于我" data-en="A LITTLE ABOUT ME" class="section-kicker">关于我</span>
+        <h2 class="reveal"><span data-zh="喜欢出发，&lt;br&gt;也喜欢&lt;br&gt;&lt;em&gt;记住沿途。&lt;/em&gt;" data-en="I like going places.&lt;br&gt;And remembering&lt;br&gt;&lt;em&gt;the way there.&lt;/em&gt;" >喜欢出发，<br>也喜欢<br><em>记住沿途。</em></span></h2>
+        <div class="about-intro">
+          <p data-zh="我是张德帅。喜欢旅行，也喜欢把路上的风景和自己的样子，一起留在照片里。" data-en="I’m Zhang Deshuai. I like travelling and keeping photographs of the places I visit—and of myself along the way." >我是张德帅。喜欢旅行，也喜欢把路上的风景和自己的样子，一起留在照片里。</p>
+          <p data-zh="这里收着几段山野、草原、老建筑和海边的片刻。翻翻相册，也就多认识我一点。" data-en="This is a small collection of moments in the mountains, across the grassland, beside old buildings and by the sea. Have a look around and get to know me a little." >这里收着几段山野、草原、老建筑和海边的片刻。翻翻相册，也就多认识我一点。</p>
+        </div>
+        <div class="personal-tags"><span data-zh="去看看世界" data-en="See a little more" >去看看世界</span><span data-zh="记录眼前" data-en="Keep a moment" >记录眼前</span><span data-zh="享受途中" data-en="Enjoy the way" >享受途中</span></div>
+      </div>
+    </section>
+    <section id="work" class="work travel-work section-pad">
+      <div class="work-header">
+        <div><span data-zh="旅行相册" data-en="MY TRAVEL JOURNAL" class="section-kicker">旅行相册</span><h2 data-zh="一路上的我，&lt;em&gt;和风景。&lt;/em&gt;" data-en="Me, &lt;em&gt;along the way.&lt;/em&gt;" >一路上的我，<em>和风景。</em></h2></div>
+        <div class="gallery-controls"><button id="previous" aria-label="上一张照片">‹</button><button id="next" aria-label="下一张照片">›</button></div>
+      </div>
+      <p data-zh="山野、草原、建筑与海边，都是想留下的片刻。选一段风景，点开照片慢慢看。" data-en="Mountains, grassland, old buildings and the sea. Choose a view, then open a photograph and take your time." class="album-intro">山野、草原、建筑与海边，都是想留下的片刻。选一段风景，点开照片慢慢看。</p>
+      <!-- album:start -->
+      <div class="album-filters" role="group" aria-label="照片分类">
+        <button type="button" data-filter="all" aria-pressed="true" aria-controls="travel-photos"><span data-zh="全部" data-en="All" >全部</span><span class="filter-count">14</span></button>
+        <button type="button" data-filter="mountains" aria-pressed="false" aria-controls="travel-photos"><span data-zh="山野" data-en="Mountains" >山野</span><span class="filter-count">07</span></button>
+        <button type="button" data-filter="grassland" aria-pressed="false" aria-controls="travel-photos"><span data-zh="草原" data-en="Grassland" >草原</span><span class="filter-count">03</span></button>
+        <button type="button" data-filter="architecture" aria-pressed="false" aria-controls="travel-photos"><span data-zh="建筑" data-en="Architecture" >建筑</span><span class="filter-count">03</span></button>
+        <button type="button" data-filter="sea" aria-pressed="false" aria-controls="travel-photos"><span data-zh="海边" data-en="Seaside" >海边</span><span class="filter-count">01</span></button>
+      </div>
+      <div class="projects" id="travel-photos" tabindex="0" aria-label="旅行照片，可左右滚动">
+        <button class="project" data-project="0" data-category="mountains" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/mountain-moment.jpg" data-full="assets/travel/mountain-moment.jpg" width="1080" height="1440" alt="戴着帽子和墨镜的张德帅站在山石上，双手竖起大拇指，身后是云层和金色的天光。" data-alt-zh="戴着帽子和墨镜的张德帅站在山石上，双手竖起大拇指，身后是云层和金色的天光。" data-alt-en="Zhang Deshuai stands on rocks with both thumbs up, against mountains, clouds and golden light." style="object-position:50% 55%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="给这一刻点个赞" data-en="A thumbs-up to this moment" >给这一刻点个赞</h3><span data-zh="山间留影" data-en="A moment in the mountains" >山间留影</span></div>
+          <p data-zh="云层下露出一线金色，身后是连绵的山。站在石头上，给眼前这一刻点个赞。" data-en="A line of gold beneath the clouds, with mountains stretching behind me. A moment worth a thumbs-up." class="photo-caption">云层下露出一线金色，身后是连绵的山。站在石头上，给眼前这一刻点个赞。</p>
+        </button>
+        <button class="project" data-project="1" data-category="mountains" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/among-the-peaks.jpg" data-full="assets/travel/among-the-peaks.jpg" width="1080" height="1620" alt="两位戴墨镜的旅行者并肩站在高耸的灰色岩壁前。" data-alt-zh="两位戴墨镜的旅行者并肩站在高耸的灰色岩壁前。" data-alt-en="Two travellers wearing sunglasses stand together beneath tall grey rock faces." style="object-position:50% 90%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="山很大，我们在这里" data-en="Small figures, big mountains" >山很大，我们在这里</h3><span data-zh="峭壁前的合影" data-en="Together beneath the peaks" >峭壁前的合影</span></div>
+          <p data-zh="黑色的衣服、灰色的岩壁，还有头顶的一小片蓝天。把同行的人也放进画面，风景就多了一层记忆。" data-en="Dark clothes, grey rock and a little blue sky overhead. The people in the frame become part of the memory." class="photo-caption">黑色的衣服、灰色的岩壁，还有头顶的一小片蓝天。把同行的人也放进画面，风景就多了一层记忆。</p>
+        </button>
+        <button class="project" data-project="2" data-category="mountains" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/through-the-snow.jpg" data-full="assets/travel/through-the-snow.jpg" width="1080" height="1440" alt="风雪中的山间公路向右转弯，路上有车辆，两侧是积雪的山坡和电线杆。" data-alt-zh="风雪中的山间公路向右转弯，路上有车辆，两侧是积雪的山坡和电线杆。" data-alt-en="Cars travel along a winding mountain road in blowing snow, with pale hills and utility poles beside it." style="object-position:50% 65%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="路过一场风雪" data-en="Through the snow" >路过一场风雪</h3><span data-zh="车窗外的公路" data-en="The road beyond the window" >车窗外的公路</span></div>
+          <p data-zh="公路向山间转弯，风雪把远处的轮廓变淡。旅途里的风景，有时就在车窗外。" data-en="The road bends into the hills as snow softens the distance. Sometimes the view is right outside the window." class="photo-caption">公路向山间转弯，风雪把远处的轮廓变淡。旅途里的风景，有时就在车窗外。</p>
+        </button>
+        <button class="project" data-project="3" data-category="mountains" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/clouds-between-mountains.jpg" data-full="assets/travel/clouds-between-mountains.jpg" width="1080" height="1440" alt="近处的枝叶勾勒出远处蓝色群山和山谷间的大片云雾。" data-alt-zh="近处的枝叶勾勒出远处蓝色群山和山谷间的大片云雾。" data-alt-en="Foreground branches frame blue mountain ridges and clouds filling the valleys." style="object-position:50% 50%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="云从山那边过来" data-en="Clouds beyond the ridge" >云从山那边过来</h3><span data-zh="山谷与云海" data-en="Ridges and a sea of clouds" >山谷与云海</span></div>
+          <p data-zh="眼前是枝叶，远处是蓝色的山影。云雾铺在山谷间，这张照片适合慢慢看。" data-en="Leaves in the foreground, blue ridges in the distance. Clouds fill the valleys. A photograph to spend a little time with." class="photo-caption">眼前是枝叶，远处是蓝色的山影。云雾铺在山谷间，这张照片适合慢慢看。</p>
+        </button>
+        <button class="project" data-project="4" data-category="grassland" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/a-slower-pace.jpg" data-full="assets/travel/a-slower-pace.jpg" width="1080" height="1920" alt="三位戴头盔的骑马者沿着晴天里的草地前行，背景是田野和高高的树。" data-alt-zh="三位戴头盔的骑马者沿着晴天里的草地前行，背景是田野和高高的树。" data-alt-en="Three helmeted riders cross a grassy area beneath a blue sky, with fields and tall trees behind them." style="object-position:50% 61%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="跟着马蹄，慢一点" data-en="At a different pace" >跟着马蹄，慢一点</h3><span data-zh="晴天里的骑马时光" data-en="A ride under blue skies" >晴天里的骑马时光</span></div>
+          <p data-zh="蓝天、草地，几匹马排着队向前。换一种方式看看沿途，连晴天都显得更悠长。" data-en="Blue sky, tall grass and horses following one another. A different way to take in the view." class="photo-caption">蓝天、草地，几匹马排着队向前。换一种方式看看沿途，连晴天都显得更悠长。</p>
+        </button>
+        <button class="project" data-project="5" data-category="sea" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/time-by-the-sea.jpg" data-full="assets/travel/time-by-the-sea.jpg" width="1080" height="1440" alt="暖色天空下，一位旅行者拿着鱼竿站在海边的礁石上，周围是海浪。" data-alt-zh="暖色天空下，一位旅行者拿着鱼竿站在海边的礁石上，周围是海浪。" data-alt-en="A traveller holding a fishing rod stands on a coastal rock, surrounded by waves beneath a warm sky." style="object-position:50% 65%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="把时间交给海" data-en="Time by the sea" >把时间交给海</h3><span data-zh="礁石上的垂钓身影" data-en="Fishing from the rocks" >礁石上的垂钓身影</span></div>
+          <p data-zh="一根鱼竿，一块礁石，面前是一整片海。喜欢这张照片里的安静，也想把这样的片刻留久一点。" data-en="A fishing rod, a rock and the sea ahead. I like the quiet in this photograph—a moment I want to hold on to." class="photo-caption">一根鱼竿，一块礁石，面前是一整片海。喜欢这张照片里的安静，也想把这样的片刻留久一点。</p>
+        </button>
+        <button class="project" data-project="6" data-category="architecture" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/looking-up-at-time-thumb.webp" data-full="assets/travel/looking-up-at-time.webp" width="1650" height="2200" alt="仰视一座墙面斑驳的浅色旧建筑，双塔、圆窗和层叠的拱门伸向阴天的天空。" data-alt-zh="仰视一座墙面斑驳的浅色旧建筑，双塔、圆窗和层叠的拱门伸向阴天的天空。" data-alt-en="An upward view of a weathered pale building with twin towers, a circular window and layered arches beneath an overcast sky." style="object-position:50% 50%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="抬头，看见旧时光" data-en="Looking up at time" >抬头，看见旧时光</h3><span data-zh="仰望旧建筑" data-en="An upward glance" >仰望旧建筑</span></div>
+          <p data-zh="从门前抬起头，圆窗、拱线和高高的塔楼依次进入画面。墙面有些斑驳，细节却让人舍不得移开目光。" data-en="Looking up from the doorway, I follow the circular window, the arches and the towers. The weathered walls have so many details to linger over." class="photo-caption">从门前抬起头，圆窗、拱线和高高的塔楼依次进入画面。墙面有些斑驳，细节却让人舍不得移开目光。</p>
+        </button>
+        <button class="project" data-project="7" data-category="architecture" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/before-the-old-door-thumb.webp" data-full="assets/travel/before-the-old-door.webp" width="1650" height="2200" alt="旧建筑的正面全景，双塔与中央圆窗左右对称，前方是石板庭院，后方是绿树。" data-alt-zh="旧建筑的正面全景，双塔与中央圆窗左右对称，前方是石板庭院，后方是绿树。" data-alt-en="A frontal view of an old building with symmetrical twin towers and a circular window, stone paving in front and trees behind." style="object-position:50% 50%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="在老建筑前，站一会儿" data-en="A pause before an old doorway" >在老建筑前，站一会儿</h3><span data-zh="石阶与双塔" data-en="Stone steps and twin towers" >石阶与双塔</span></div>
+          <p data-zh="退后一点，把整座立面放进镜头。两座塔楼、中央的圆窗，还有门前的石板路，安安静静地排在一起。" data-en="A few steps back, the whole façade comes into view. Twin towers, a central circular window and the stone paving below settle into a quiet symmetry." class="photo-caption">退后一点，把整座立面放进镜头。两座塔楼、中央的圆窗，还有门前的石板路，安安静静地排在一起。</p>
+        </button>
+        <button class="project" data-project="8" data-category="grassland" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/riding-under-clouds-thumb.webp" data-full="assets/travel/riding-under-clouds.webp" width="1080" height="1440" alt="张德帅骑着灰白色的马从草地上经过，远处可见水面、低矮山影和厚厚的云层。" data-alt-zh="张德帅骑着灰白色的马从草地上经过，远处可见水面、低矮山影和厚厚的云层。" data-alt-en="Zhang Deshuai rides a grey horse across green grassland, with water, distant low hills and a broad cloudy sky behind him." style="object-position:50% 65%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="马蹄慢慢，云也慢慢" data-en="Hoofbeats beneath the clouds" >马蹄慢慢，云也慢慢</h3><span data-zh="草原上的侧影" data-en="A ride across the grassland" >草原上的侧影</span></div>
+          <p data-zh="灰白色的马走过草地，远处的水面接着低低的云。人在这样开阔的地方，连照片里都多了些空白。" data-en="A grey horse crosses the grass, with water and low clouds in the distance. There is so much open space here, even the photograph seems to breathe." class="photo-caption">灰白色的马走过草地，远处的水面接着低低的云。人在这样开阔的地方，连照片里都多了些空白。</p>
+        </button>
+        <button class="project" data-project="9" data-category="grassland" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/a-photo-on-horseback-thumb.webp" data-full="assets/travel/a-photo-on-horseback.webp" width="1650" height="2200" alt="戴墨镜的张德帅骑在灰白色的马上望向镜头，背景是开阔草原、远山和阴云。" data-alt-zh="戴墨镜的张德帅骑在灰白色的马上望向镜头，背景是开阔草原、远山和阴云。" data-alt-en="Wearing sunglasses, Zhang Deshuai looks towards the camera on a grey horse, with open grassland, distant hills and clouds behind him." style="object-position:50% 65%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="在马背上，留个影" data-en="A photograph on horseback" >在马背上，留个影</h3><span data-zh="绿野里的回望" data-en="A glance across the green" >绿野里的回望</span></div>
+          <p data-zh="转向镜头，和这匹灰白色的马一起留个影。身后是铺开的绿地，头顶是大片天空，画面简单，也足够记住。" data-en="Turning towards the camera for a photograph with this grey horse. Green land behind me, a wide sky above—a simple frame with plenty to remember." class="photo-caption">转向镜头，和这匹灰白色的马一起留个影。身后是铺开的绿地，头顶是大片天空，画面简单，也足够记住。</p>
+        </button>
+        <button class="project" data-project="10" data-category="mountains" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/pause-before-snowy-peaks-thumb.webp" data-full="assets/travel/pause-before-snowy-peaks.webp" width="1650" height="2200" alt="张德帅穿棕色外套、戴黑帽和墨镜，拿着饮料站在雪山前，侧头望向远处。" data-alt-zh="张德帅穿棕色外套、戴黑帽和墨镜，拿着饮料站在雪山前，侧头望向远处。" data-alt-en="Zhang Deshuai wears a brown jacket, black hat and sunglasses, holding a drink and looking into the distance in front of snowy mountains." style="object-position:50% 50%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="雪山前，停一会儿" data-en="A pause before the snowy peaks" >雪山前，停一会儿</h3><span data-zh="山风里的片刻" data-en="A moment in the mountains" >山风里的片刻</span></div>
+          <p data-zh="手里拿着一杯饮料，目光留在远处。棕色外套和白色山脊放在同一张照片里，是旅途中很喜欢的一幕。" data-en="A drink in hand, looking out into the distance. A brown jacket against white mountain ridges—one of those travel scenes I like coming back to." class="photo-caption">手里拿着一杯饮料，目光留在远处。棕色外套和白色山脊放在同一张照片里，是旅途中很喜欢的一幕。</p>
+        </button>
+        <button class="project" data-project="11" data-category="mountains" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/cheers-to-the-mountains-thumb.webp" data-full="assets/travel/cheers-to-the-mountains.webp" width="1650" height="2200" alt="张德帅站在雪山前仰头举起饮料杯，穿着棕色外套和黑色长裤，身旁有叠起的石块。" data-alt-zh="张德帅站在雪山前仰头举起饮料杯，穿着棕色外套和黑色长裤，身旁有叠起的石块。" data-alt-en="Zhang Deshuai lifts a drink towards the cloudy sky before snowy mountains, wearing a brown jacket and black trousers, with stacked stones nearby." style="object-position:50% 50%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="和雪山，碰个杯" data-en="Cheers to the mountains" >和雪山，碰个杯</h3><span data-zh="举杯向天空" data-en="A toast to the sky" >举杯向天空</span></div>
+          <p data-zh="把杯子举高一点，和眼前的雪山打个招呼。风景很壮阔，姿势可以随意一点，留住当时那份轻松就好。" data-en="Raising my cup to say hello to the snowy peaks. The view is grand; the pose can be casual. I just want to keep the lightness of this moment." class="photo-caption">把杯子举高一点，和眼前的雪山打个招呼。风景很壮阔，姿势可以随意一点，留住当时那份轻松就好。</p>
+        </button>
+        <button class="project" data-project="12" data-category="mountains" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/facing-the-mountains-thumb.webp" data-full="assets/travel/facing-the-mountains.webp" width="2014" height="2014" alt="张德帅的背侧影位于画面左侧，戴黑帽、穿棕色外套，望着层层积雪的山脊。" data-alt-zh="张德帅的背侧影位于画面左侧，戴黑帽、穿棕色外套，望着层层积雪的山脊。" data-alt-en="Seen from behind on the left, Zhang Deshuai wears a black hat and brown jacket while looking across layers of snow-covered ridges." style="object-position:35% 50%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="背对镜头，面向群山" data-en="Facing the mountains" >背对镜头，面向群山</h3><span data-zh="留一个背影" data-en="A view from behind" >留一个背影</span></div>
+          <p data-zh="这一次不看镜头，让背影陪着山脊留在画面里。雪顺着山势铺开，眼睛能走得比脚步更远。" data-en="This time I look away from the camera, leaving a figure in front of the ridges. Snow traces the slopes, and my eyes wander further than my feet." class="photo-caption">这一次不看镜头，让背影陪着山脊留在画面里。雪顺着山势铺开，眼睛能走得比脚步更远。</p>
+        </button>
+        <button class="project" data-project="13" data-category="architecture" aria-haspopup="dialog">
+          <div class="project-art travel-photo"><img src="assets/travel/clouds-above-the-wall-thumb.webp" data-full="assets/travel/clouds-above-the-wall.webp" width="1650" height="2200" alt="倾斜构图中，大片金白色云层占据蓝天，下面是浅色墙面的建筑、绿地和栏杆。" data-alt-zh="倾斜构图中，大片金白色云层占据蓝天，下面是浅色墙面的建筑、绿地和栏杆。" data-alt-en="In a tilted frame, a large golden-white cloud fills a blue sky above a pale building, green fields and a railing." style="object-position:50% 45%" loading="lazy" decoding="async" draggable="false" /><span data-zh="看完整照片" data-en="View photograph" class="view-project">看完整照片</span></div>
+          <div class="project-meta"><h3 data-zh="墙的上面，是一大朵云" data-en="A cloud above the wall" >墙的上面，是一大朵云</h3><span data-zh="路边抬头的一眼" data-en="Looking up along the way" >路边抬头的一眼</span></div>
+          <p data-zh="镜头歪了一点，云却刚好铺满天空。浅色的墙、绿色的田地和被阳光照亮的云边，让路边这一眼有了颜色。" data-en="The camera tilts, and a great cloud fills the sky. Pale walls, green fields and sunlit cloud edges bring colour to a passing glance along the road." class="photo-caption">镜头歪了一点，云却刚好铺满天空。浅色的墙、绿色的田地和被阳光照亮的云边，让路边这一眼有了颜色。</p>
+        </button>
+      </div>
+      <!-- album:end -->
+      <div class="work-footer"><p data-zh="路上的天气、同行的人，还有当时的自己。" data-en="The weather, the people and who I was in that moment." >路上的天气、同行的人，还有当时的自己。</p><span class="gallery-progress"><i></i></span><span id="gallery-count" aria-live="polite" aria-atomic="true">01 — 14</span></div>
+    </section>
+    <section class="capabilities personal-notes section-pad">
+      <div data-zh="旅行中的我" data-en="A FEW THINGS I ENJOY" class="section-kicker">旅行中的我</div>
+      <div class="services">
+        <details open><summary><span data-zh="往山野里走。" data-en="Out into the mountains." >往山野里走。</span><span class="plus" aria-hidden="true">+</span></summary><div class="service-content"><p data-zh="山峰、云层、眼前的树枝。换个地方走走，就有机会看见和平时不一样的景色。" data-en="Peaks, clouds and the branches right in front of me. Going somewhere different opens up a different view." >山峰、云层、眼前的树枝。换个地方走走，就有机会看见和平时不一样的景色。</p><span data-zh="山间 / 云海 / 开阔的视野" data-en="MOUNTAINS / CLOUDS / OPEN VIEWS" >山间 / 云海 / 开阔的视野</span></div></details>
+        <details><summary><span data-zh="让同行的人也入镜。" data-en="Leave room for the people." >让同行的人也入镜。</span><span class="plus" aria-hidden="true">+</span></summary><div class="service-content"><p data-zh="喜欢风景里有人的照片。过些时候再翻出来，记得的不只是那片山，也有一起站在山前的身影。" data-en="I like photographs with people in the landscape. Later, the memory holds both the mountains and the people who stood there." >喜欢风景里有人的照片。过些时候再翻出来，记得的不只是那片山，也有一起站在山前的身影。</p><span data-zh="同行 / 合影 / 共同的片刻" data-en="COMPANY / PHOTOGRAPHS / SHARED MOMENTS" >同行 / 合影 / 共同的片刻</span></div></details>
+        <details><summary><span data-zh="偶尔，换一种速度。" data-en="Sometimes, a different pace." >偶尔，换一种速度。</span><span class="plus" aria-hidden="true">+</span></summary><div class="service-content"><p data-zh="在草地上骑马，在海边看浪。旅途可以有很多种节奏，我想把这些不同的片刻都留下来。" data-en="A ride across the grass. A quiet moment beside the sea. Travel has different rhythms, and I want to remember a few of them." >在草地上骑马，在海边看浪。旅途可以有很多种节奏，我想把这些不同的片刻都留下来。</p><span data-zh="骑马 / 垂钓 / 慢慢看" data-en="RIDING / FISHING / TAKING IT IN" >骑马 / 垂钓 / 慢慢看</span></div></details>
+      </div>
+    </section>
+    <section id="slow" class="sound travel-pause section-pad">
+      <div class="sound-copy">
+        <span data-zh="留一点空白" data-en="A QUIET MOMENT" class="section-kicker">留一点空白</span>
+        <h2 data-zh="照片之外，&lt;br&gt;&lt;em&gt;慢一点。&lt;/em&gt;" data-en="Outside the frame,&lt;br&gt;&lt;em&gt;slow down.&lt;/em&gt;" >照片之外，<br><em>慢一点。</em></h2>
+        <p data-zh="翻照片的时候，也给自己留一点空白。&lt;br&gt;点开一段环境音，慢慢看，不着急。" data-en="A little room to pause between photographs.&lt;br&gt;Put on an ambient loop and take your time." >翻照片的时候，也给自己留一点空白。<br>点开一段环境音，慢慢看，不着急。</p>
+        <button class="sound-toggle" aria-pressed="false"><span class="play-icon" aria-hidden="true">▶</span><span data-zh="开启声音" data-en="Turn sound on" class="sound-label">开启声音</span></button>
+      </div>
+      <figure class="sound-art sea-photo"><img src="assets/travel/time-by-the-sea.jpg" width="1080" height="1440" alt="暖色天空下，一位旅行者拿着鱼竿站在海边的礁石上，周围是海浪。" data-alt-zh="暖色天空下，一位旅行者拿着鱼竿站在海边的礁石上，周围是海浪。" data-alt-en="A traveller holding a fishing rod stands on a coastal rock, surrounded by waves beneath a warm sky." class="" style="object-position:50% 65%" loading="lazy" decoding="async" draggable="false" /><figcaption><span data-zh="把时间交给海" data-en="Time by the sea" >把时间交给海</span></figcaption><div class="waveform" aria-hidden="true"></div></figure>
+    </section>
+    <section class="contact personal-outro section-pad">
+      <span data-zh="谢谢你来看看" data-en="THANKS FOR STOPPING BY" class="section-kicker">谢谢你来看看</span>
+      <h2 data-zh="下一站，&lt;br&gt;&lt;em&gt;继续出发。&lt;/em&gt;" data-en="There’s always&lt;br&gt;&lt;em&gt;another journey.&lt;/em&gt;" >下一站，<br><em>继续出发。</em></h2>
+      <p data-zh="这些照片是我的旅行记录，也是我介绍自己的方式。" data-en="These photographs are my travel journal, and one way of introducing myself." >这些照片是我的旅行记录，也是我介绍自己的方式。</p>
+      <a data-zh="再翻翻相册" data-en="Back to the photographs" class="contact-button" href="#work">再翻翻相册</a>
+    </section>
+  </main>
+  <footer class="footer"><a class="logo personal-logo" href="#top">张德帅<span>ON THE ROAD</span></a><p data-zh="在路上，记录生活。" data-en="Life, along the way." >在路上，记录生活。</p><span>© 2026 张德帅</span><a data-zh="回到顶部" data-en="Back to top" href="#top">回到顶部</a></footer>
+  <dialog id="project-dialog" class="photo-dialog" aria-labelledby="project-title">
+    <div class="dialog-top"><span data-zh="旅行手记" data-en="FROM MY TRAVEL JOURNAL" >旅行手记</span><button class="close" aria-label="关闭照片">关闭 ×</button></div>
+    <div id="project-visual"></div>
+    <div class="project-detail"><div><h2 id="project-title"></h2><p id="project-type"></p></div><p id="project-description"></p></div>
+    <div class="dialog-bottom"><span id="photo-count" aria-live="polite"></span><div class="photo-navigation"><button data-zh="上一张" data-en="Previous" id="previous-project">上一张</button><button data-zh="下一张" data-en="Next" id="next-project">下一张</button></div></div>
+  </dialog>
+</body>
+</html>
